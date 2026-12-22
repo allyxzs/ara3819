@@ -1,0 +1,10 @@
+name: ara3819
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Describing Images Guide — interactive guide to audio description good practices with examples and frequently asked questions (ARA 3819, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3819:
+    main: src/main.cr
